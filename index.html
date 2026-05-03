@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Día Mamá ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🌸 Feliz Día Mamá 🌸</h1>
+  <h1>🌸    ELSA 🌸</h1>
+  <p class="mensaje">Gracias por tu amor infinito ❤️</p>
+</header>
+
+<!-- FOTO PRINCIPAL -->
+<section class="principal">
+  <img src="img/images (1).jfif">
+</section>
+
+<!-- GALERIA -->
+<section class="galeria">
+  <img src="img/MAMI 1.jfif">
+  <img src="img/MAMI 2.jfif">
+  <img src="img/MAMI 3.jfif">
+  <img src="img/MAMI 4.jfif">
+</section>
+
+<!-- CARTA -->
+<div class="carta">
+  <h2>💌 Carta para Mamá</h2>
+  <p id="textoCarta">Mamá, eres mi inspiración cada día...</p>
+  <button onclick="cambiarMensaje()">Ver otro mensaje</button>
+</div>
+
+<!-- VIDEO AL FINAL -->
+<section class="video">
+  <video controls>
+    <source src="video/video.mp4" type="video/mp4">
+  </video>
+</section>
+<div id="visor" class="visor">
+  <img id="imgGrande">
+</div>
+<audio id="musica" autoplay muted loop>
+  <source src="musica/musica.mp3" type="audio/mp3">
+</audio>
+
+<button onclick="toggleMusica()">🎵 Música</button>
+
+<canvas id="lluvia"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
